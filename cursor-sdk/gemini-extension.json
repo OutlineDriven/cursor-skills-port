@@ -1,0 +1,6 @@
+{
+  "name": "cursor-sdk",
+  "version": "1.0.0",
+  "description": "Build apps, scripts, CI pipelines, and automations on top of the Cursor TypeScript SDK (@cursor/sdk) — runtime selection, auth, streaming, MCP, error handling, and ready-to-extend integration patterns.",
+  "contextFileName": "GEMINI.md"
+}

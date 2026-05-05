@@ -1,0 +1,6 @@
+{
+  "name": "pr-review-canvas",
+  "version": "0.1.0",
+  "description": "Render PR diffs as interactive Cursor Canvases organized for reviewer comprehension — groups changes by importance, separates boilerplate from core logic, and highlights tricky or unexpected code.",
+  "contextFileName": "GEMINI.md"
+}

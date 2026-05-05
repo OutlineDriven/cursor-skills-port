@@ -1,0 +1,6 @@
+{
+  "name": "docs-canvas",
+  "version": "0.1.0",
+  "description": "Render documentation — architecture notes, API references, runbooks, and codebase walkthroughs — as a navigable Cursor Canvas with sections, table of contents, diagrams, and cross-references.",
+  "contextFileName": "GEMINI.md"
+}
