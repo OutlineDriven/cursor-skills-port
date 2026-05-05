@@ -40,3 +40,42 @@ plugins/
 ## License
 
 MIT
+
+## Cross-host installation
+
+Skills from 9 plugins in this repo (all except `agent-compatibility`) are available on Claude Code, Codex, and Gemini CLI. Each plugin's skills are cherry-picked — agents, rules, hooks, and MCP servers are Cursor-only and not exposed to other hosts.
+
+### Claude Code
+
+Install a specific plugin by pointing at its subdirectory:
+
+```
+/plugin install ./cli-for-agent
+```
+
+Or browse the full list via the Claude Code marketplace manifest at `.claude-plugin/marketplace.json`.
+
+### Codex
+
+The Codex marketplace manifest is at `.agents/plugins/marketplace.json`. Install per the Codex install flow, pointing at each plugin's subdirectory.
+
+### Gemini CLI
+
+Install a plugin locally:
+
+```
+gemini extensions link ./cli-for-agent
+```
+
+Remote install (replace `<owner>/<repo>` with the actual GitHub path):
+
+```
+gemini extensions install https://github.com/<owner>/<repo> --subdir cli-for-agent
+```
+
+For Gemini gallery listing, tag the GitHub repository with the topic `gemini-cli-extension`.
+
+### Notes
+
+- `agent-compatibility` is Cursor-only. Its skill (`check-agent-compatibility`) depends on Cursor-specific subagents and is not available on other hosts.
+- Replace `cli-for-agent` in the examples above with any of the 9 compatible plugin names: `cli-for-agent`, `continual-learning`, `create-plugin`, `cursor-sdk`, `cursor-team-kit`, `docs-canvas`, `pr-review-canvas`, `ralph-loop`, `teaching`.
