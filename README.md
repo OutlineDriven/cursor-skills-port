@@ -47,30 +47,22 @@ Skills from 9 plugins in this repo (all except `agent-compatibility`) are availa
 
 ### Claude Code
 
-Install a specific plugin by pointing at its subdirectory:
-
 ```
-/plugin install ./cli-for-agent
+/plugin marketplace add OutlineDriven/cursor-skills-port
 ```
 
 Or browse the full list via the Claude Code marketplace manifest at `.claude-plugin/marketplace.json`.
 
 ### Codex
 
-The Codex marketplace manifest is at `.agents/plugins/marketplace.json`. Install per the Codex install flow, pointing at each plugin's subdirectory.
+```
+codex plugin marketplace add https://github.com/OutlineDriven/cursor-skills-port
+```
 
 ### Gemini CLI
 
-Install a plugin locally:
-
 ```
-gemini extensions link ./cli-for-agent
-```
-
-Remote install (replace `<owner>/<repo>` with the actual GitHub path):
-
-```
-gemini extensions install https://github.com/<owner>/<repo> --subdir cli-for-agent
+gemini extensions install https://github.com/OutlineDriven/cursor-skills-port
 ```
 
 For Gemini gallery listing, tag the GitHub repository with the topic `gemini-cli-extension`.
